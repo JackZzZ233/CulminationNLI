@@ -1,0 +1,10 @@
+# Model outputs and metrics written by the scripts
+results/
+
+# Downloaded model weights
+models/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
