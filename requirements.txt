@@ -1,0 +1,6 @@
+torch==2.14.0
+transformers==5.22.2
+vllm==0.34.0
+numpy
+pandas
+scipy
